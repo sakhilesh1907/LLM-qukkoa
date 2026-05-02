@@ -1,0 +1,27 @@
+# Model files (too large for GitHub - use Git LFS or store separately)
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log

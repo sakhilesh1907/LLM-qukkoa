@@ -1,0 +1,21 @@
+{
+  "name": "novarag-chat-interface",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cheerio": "^1.2.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.1.1",
+    "natural": "^8.1.1",
+    "openai": "^4.79.0",
+    "pdf-parse": "^2.4.5"
+  }
+}

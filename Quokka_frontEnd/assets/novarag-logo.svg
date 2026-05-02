@@ -1,0 +1,27 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="8" x2="152" y2="152" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071C2D"/>
+      <stop offset="1" stop-color="#0E2E4C"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="46" y1="44" x2="114" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EF5FF"/>
+      <stop offset="1" stop-color="#2FA7FF"/>
+    </linearGradient>
+    <filter id="glow" x="26" y="24" width="108" height="112" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="3" result="effect1_foregroundBlur"/>
+    </filter>
+  </defs>
+
+  <rect x="8" y="8" width="144" height="144" rx="30" fill="url(#bg)"/>
+  <circle cx="80" cy="80" r="74" stroke="#1A4E7F" stroke-opacity="0.45"/>
+
+  <g filter="url(#glow)">
+    <path d="M50 118V42L110 118V42" stroke="url(#stroke)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M60 108V58L100 108V58" stroke="#9BFBFF" stroke-opacity="0.75" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M52 46L108 114" stroke="#49B9FF" stroke-opacity="0.35" stroke-width="1.8"/>
+    <path d="M48 120H112" stroke="#49B9FF" stroke-opacity="0.2" stroke-width="1.4"/>
+  </g>
+</svg>
